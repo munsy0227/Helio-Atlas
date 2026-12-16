@@ -4,7 +4,8 @@
 
 <p align="center">
   <strong>태양에서 명왕성 너머까지, 시간의 흐름을 따라 태양계를 탐험하세요.</strong><br>
-  NASA JPL의 천문 데이터를 바탕으로 구현한 실시간 3D 태양계 시뮬레이션입니다.
+  NASA JPL의 천문 데이터를 바탕으로 33개 천체의 움직임을 실시간 3D로 재현합니다.<br>
+  <strong>GPT-6.3 Astra</strong>를 활용해 만든 태양계 공전 시뮬레이션 과제입니다.
 </p>
 
 <p align="center">
