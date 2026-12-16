@@ -1,0 +1,12 @@
+HYG.bin
+Source: HYG Stellar Database v4.1, David Nash / Astronexus
+https://github.com/astronexus/HYG-Database
+https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv
+License for this data file: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Modifications for Helio Atlas: filtered out the Sun and stars dimmer than magnitude 7.5, transformed
+J2000 right ascension and declination into ecliptic direction vectors, supplied 0.6 for missing color
+indices, and packed the directions, magnitudes and B-V color indices into little-endian float32 records.
+This adapted data file is shared under the same CC BY-SA 4.0 license. The source is not affiliated
+with or endorsing this application.
