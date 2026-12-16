@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#시작하기">시작하기</a>　·　<a href="#조작법">조작법</a>　·　<a href="#기술과-성능">기술과 성능</a>　·　<a href="작업내용.md">작업 기록</a>
+  <strong><a href="https://github.com/munsy0227/Helio-Atlas/releases/latest">실행판 다운로드</a></strong>　·　<a href="#시작하기">시작하기</a>　·　<a href="#조작법">조작법</a>　·　<a href="#기술과-성능">기술과 성능</a>　·　<a href="작업내용.md">작업 기록</a>
 </p>
 
 [![지구 확대 관측 화면. 왼쪽의 지구에서는 낮과 밤의 경계가 보이고 오른쪽에는 크기와 공전 주기가 표시된다.](Tools/Guide/Earth.png)](Tools/Guide/Earth.png)
@@ -63,6 +63,10 @@
 | 2022년 11월 8일 10시 59분 | 달 · 월식 | 달이 지구의 그림자 속으로 들어갑니다. |
 
 ## 시작하기
+
+**바로 관측하려면** [최신 릴리스](https://github.com/munsy0227/Helio-Atlas/releases/latest)에서 운영체제에 맞는 파일을 받아 압축을 모두 푸세요. Windows에서는 `HelioAtlas.exe`를, Linux에서는 `./HelioAtlas.x86_64`를 실행하세요. Unity 설치 없이 오프라인으로 관측할 수 있습니다.
+
+### Unity에서 프로젝트 열기
 
 Unity Hub에서 **Unity 6000.0.85f2**를 설치하세요. 지도, 글꼴, 3D 모형은 [Git LFS](https://git-lfs.com/)로 관리합니다. Git과 Git LFS를 설치한 뒤 아래 명령으로 프로젝트를 복제하세요.
 
